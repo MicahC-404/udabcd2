@@ -79,3 +79,6 @@ Head over to `test` folder and create a new file to write the tests.
 
 ## Proof of Contract Creation, SEPOLIA ETHERSCAN URL
 https://sepolia.etherscan.io/address/0x4E07b9337Eef61c003662977526d9152B7188c34
+
+## New Contract after revisions 05/06/2026 Second Submission
+https://sepolia.etherscan.io/address/0x72a80491ca598b18a783daf27aec0ac2173a943e

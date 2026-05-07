@@ -17,7 +17,7 @@ contract CollateralizedLoan {
 
     // Create a mapping to manage the loans
     mapping(uint => Loan) public loans;
-    uint public nextLoanId = 1; // Start IDs at 1
+    uint public nextLoanId = 0; // Start IDs at 0
 
     // Events
     event LoanRequested(uint indexed loanId, address indexed borrower, uint collateralAmount, uint loanAmount);
